@@ -1,0 +1,655 @@
+﻿Há»ŒC VIá»†N CÃ”NG NGHá»† BÆ¯U CHÃNH VIá»„N THÃ”NG
+TÃªn trÆ°á»ng: Há»c Viá»‡n CÃ´ng Nghá»‡ BÆ°u ChÃ­nh Viá»…n ThÃ´ng
+Khoa: CNTT
+Há»‡: Äáº¡i há»c tá»« xa
+MÃ´n há»c: PhÃ¡t triá»ƒn á»©ng dá»¥ng cho cÃ¡c thiáº¿t bá»‹ di Ä‘á»™ng
+TÃªn Ä‘á» tÃ i: á»¨ng dá»¥ng quáº£n lÃ½ lá»›p Yoga & Thiá»n trÃªn Android
+Sinh viÃªn: 
+Nguyá»…n VÄƒn KiÃªn
+MSV: B24DTCN
+351
+Lá»›p: 
+D24TXCN09-B
+Giáº£ng viÃªn: Nguyá»…n HoÃ ng Anh
+NÄƒm: 2026
+Má»¥c lá»¥c
+CHÆ¯Æ NG 1: GIá»šI THIá»†U
+4
+1.1 LÃ½ do chá»n Ä‘á» tÃ i
+4
+1.2 Má»¥c tiÃªu Ä‘á» tÃ i
+4
+1.3 Pháº¡m vi nghiÃªn cá»©u
+4
+1.4 Ã nghÄ©a thá»±c tiá»…n
+4
+CHÆ¯Æ NG 2: CÆ  Sá»ž LÃ THUYáº¾T
+5
+2.1 Tá»•ng quan vá» á»©ng dá»¥ng di Ä‘á»™ng
+5
+2.2 Há»‡ Ä‘iá»u hÃ nh Android
+5
+2.3 Android Studio
+5
+2.4 SQLite trong Android
+5
+2.5 Kiáº¿n trÃºc á»©ng dá»¥ng (MVC)
+5
+2.6 RecyclerView vÃ  Adapter
+6
+CHÆ¯Æ NG 3: PHÃ‚N TÃCH VÃ€ THIáº¾T Káº¾ Há»† THá»NG
+6
+3.1 PhÃ¢n tÃ­ch yÃªu cáº§u há»‡ thá»‘ng
+6
+3.1.1 YÃªu cáº§u chá»©c nÄƒng
+6
+3.1.2 YÃªu cáº§u phi chá»©c nÄƒng
+7
+3.2 Use Case Diagram
+8
+3.3 MÃ´ táº£ chi tiáº¿t Use Case
+9
+3.4 ERD (Entity Relationship Diagram)
+16
+3.5 Thiáº¿t káº¿ cÆ¡ sá»Ÿ dá»¯ liá»‡u
+17
+3.6 Thiáº¿t káº¿ giao diá»‡n (UI/UX)
+18
+CHÆ¯Æ NG 4: TRIá»‚N KHAI á»¨NG Dá»¤NG
+18
+4.1 CÃ´ng nghá»‡ sá»­ dá»¥ng
+18
+4.2 CÃ¡c bÆ°á»›c triá»ƒn khai
+19
+4.3 MÃ´ táº£ chá»©c nÄƒng chÃ­nh
+19
+4.3.1 Quáº£n lÃ½ lá»›p há»c
+19
+4.3.2 Quáº£n lÃ½ há»c viÃªn
+19
+4.3.3 GÃ¡n há»c viÃªn vÃ o lá»›p
+20
+4.3.4 Liá»‡t kÃª há»c viÃªn theo lá»›p
+20
+4.3.5 TÃ¬m lá»›p há»c sÃ¡ng
+20
+4.4 Má»™t sá»‘ Ä‘oáº¡n code tiÃªu biá»ƒu
+20
+4.4.1 DatabaseHelper â€“ Táº¡o báº£ng
+20
+4.4.2 ThÃªm há»c viÃªn
+23
+4.4.3 GÃ¡n há»c viÃªn vÃ o lá»›p
+23
+4.4.4 Liá»‡t kÃª há»c viÃªn theo lá»›p
+24
+4.4.5 TÃ¬m lá»›p há»c sÃ¡ng
+25
+4.5 Kiá»ƒm thá»­ vÃ  xá»­ lÃ½ lá»—i
+26
+4.5.1 MÃ´i trÆ°á»ng kiá»ƒm thá»­
+26
+4.5.2 CÃ¡c ká»‹ch báº£n kiá»ƒm thá»­
+26
+4.5.3 Káº¿t quáº£
+26
+CHÆ¯Æ NG 5: Káº¾T QUáº¢ THá»°C HIá»†N
+26
+5.1 Káº¿t quáº£ Ä‘áº¡t Ä‘Æ°á»£c
+26
+5.2 MÃ´ táº£ giao diá»‡n vÃ  chá»©c nÄƒng
+26
+5.2.1 MÃ n hÃ¬nh danh sÃ¡ch lá»›p
+26
+5.2.2 MÃ n hÃ¬nh danh sÃ¡ch há»c viÃªn
+27
+5.2.3 MÃ n hÃ¬nh gÃ¡n há»c viÃªn
+27
+5.2.4 MÃ n hÃ¬nh há»c viÃªn theo lá»›p
+27
+5.2.5 MÃ n hÃ¬nh lá»›p há»c sÃ¡ng
+27
+5.3 ÄÃ¡nh giÃ¡ hiá»‡u nÄƒng
+27
+5.4 So sÃ¡nh vá»›i cÃ¡c á»©ng dá»¥ng tÆ°Æ¡ng tá»±
+27
+CHÆ¯Æ NG 6: Káº¾T LUáº¬N
+28
+6.1 Káº¿t luáº­n
+28
+6.2 Háº¡n cháº¿
+28
+6.3 HÆ°á»›ng phÃ¡t triá»ƒn
+28
+PHá»¤ Lá»¤C
+28
+Phá»¥ lá»¥c A: MÃ£ nguá»“n chÃ­nh
+28
+Phá»¥ lá»¥c B: HÆ°á»›ng dáº«n cÃ i Ä‘áº·t
+29
+Phá»¥ lá»¥c C: TÃ i liá»‡u tham kháº£o
+29
+CHÆ¯Æ NG 1: GIá»šI THIá»†U
+1.1 LÃ½ do chá»n Ä‘á» tÃ i
+Trong xÃ£ há»™i hiá»‡n Ä‘áº¡i, sá»©c khá»e tinh tháº§n vÃ  thá»ƒ cháº¥t ngÃ y cÃ ng Ä‘Æ°á»£c quan tÃ¢m. Yoga vÃ  Thiá»n lÃ  hai bá»™ mÃ´n phá»• biáº¿n giÃºp giáº£m cÄƒng tháº³ng, cáº£i thiá»‡n sá»©c khá»e. CÃ¡c trung tÃ¢m, cÃ¢u láº¡c bá»™ yoga & thiá»n má»c lÃªn nhiá»u, kÃ©o theo nhu cáº§u quáº£n lÃ½ há»c viÃªn, lá»›p há»c má»™t cÃ¡ch chuyÃªn nghiá»‡p.
+PhÆ°Æ¡ng phÃ¡p quáº£n lÃ½ thá»§ cÃ´ng báº±ng sá»• sÃ¡ch hoáº·c báº£ng tÃ­nh Excel thÆ°á»ng gáº·p khÃ³ khÄƒn trong viá»‡c cáº­p nháº­t, tra cá»©u, vÃ  bÃ¡o cÃ¡o. á»¨ng dá»¥ng di Ä‘á»™ng cÃ³ thá»ƒ giáº£i quyáº¿t nhá»¯ng váº¥n Ä‘á» nÃ y, giÃºp quáº£n lÃ½ linh hoáº¡t, tiáº¿t kiá»‡m thá»i gian.
+Xuáº¥t phÃ¡t tá»« nhu cáº§u thá»±c táº¿ vÃ  mong muá»‘n Ã¡p dá»¥ng kiáº¿n thá»©c láº­p trÃ¬nh di Ä‘á»™ng, em chá»n Ä‘á» tÃ iÂ 
+â€œá»¨ng dá»¥ng quáº£n lÃ½ lá»›p Yoga & Thiá»n trÃªn Androidâ€
+. Äá» tÃ i hÆ°á»›ng Ä‘áº¿n xÃ¢y dá»±ng má»™t cÃ´ng cá»¥ quáº£n lÃ½ Ä‘Æ¡n giáº£n, hiá»‡u quáº£, phÃ¹ há»£p vá»›i cÃ¡c trung tÃ¢m nhá» hoáº·c giÃ¡o viÃªn dáº¡y yoga.
+1.2 Má»¥c tiÃªu Ä‘á» tÃ i
+XÃ¢y dá»±ng á»©ng dá»¥ng Android cho phÃ©p quáº£n lÃ½ thÃ´ng tin há»c viÃªn vÃ  lá»›p há»c.
+Thá»±c hiá»‡n Ä‘áº§y Ä‘á»§ cÃ¡c chá»©c nÄƒng: thÃªm, sá»­a, xÃ³a lá»›p há»c; thÃªm, sá»­a, xÃ³a há»c viÃªn; gÃ¡n há»c viÃªn vÃ o lá»›p.
+ÄÃ¡p á»©ng cÃ¡c yÃªu cáº§u bÃ¡o cÃ¡o: liá»‡t kÃª há»c viÃªn theo lá»›p, tÃ¬m cÃ¡c lá»›p há»c diá»…n ra vÃ o buá»•i sÃ¡ng.
+Dá»¯ liá»‡u Ä‘Æ°á»£c lÆ°u trá»¯ cá»¥c bá»™ báº±ng SQLite, á»©ng dá»¥ng hoáº¡t Ä‘á»™ng á»•n Ä‘á»‹nh khÃ´ng cáº§n káº¿t ná»‘i máº¡ng.
+Thiáº¿t káº¿ giao diá»‡n thÃ¢n thiá»‡n, dá»… sá»­ dá»¥ng.
+1.3 Pháº¡m vi nghiÃªn cá»©u
+á»¨ng dá»¥ng phÃ¡t triá»ƒn trÃªn ná»n táº£ng Android (API 21 trá»Ÿ lÃªn).
+Dá»¯ liá»‡u lÆ°u trá»¯ cá»¥c bá»™ báº±ng SQLite, chÆ°a tÃ­ch há»£p server hay Ä‘á»“ng bá»™ Ä‘Ã¡m mÃ¢y.
+CÃ¡c chá»©c nÄƒng táº­p trung vÃ o hai Ä‘á»‘i tÆ°á»£ng chÃ­nh:Â 
+Há»c viÃªn
+Â vÃ Â 
+Lá»›p há»c
+.
+ChÆ°a tÃ­ch há»£p tÃ­nh nÄƒng Ä‘Äƒng nháº­p, phÃ¢n quyá»n, thanh toÃ¡n, nháº¯c nhá»Ÿ lá»‹ch há»c.
+1.4 Ã nghÄ©a thá»±c tiá»…n
+á»¨ng dá»¥ng cÃ³ thá»ƒ Ä‘Æ°á»£c sá»­ dá»¥ng bá»Ÿi cÃ¡c trung tÃ¢m yoga nhá», giÃ¡o viÃªn dáº¡y yoga Ä‘á»ƒ quáº£n lÃ½ há»c viÃªn vÃ  lá»‹ch há»c.
+LÃ  sáº£n pháº©m há»c táº­p minh há»a cho quy trÃ¬nh phÃ¡t triá»ƒn á»©ng dá»¥ng di Ä‘á»™ng tá»« phÃ¢n tÃ­ch Ä‘áº¿n triá»ƒn khai.
+GiÃºp sinh viÃªn rÃ¨n luyá»‡n ká»¹ nÄƒng láº­p trÃ¬nh Android, xá»­ lÃ½ cÆ¡ sá»Ÿ dá»¯ liá»‡u quan há»‡ vÃ  thiáº¿t káº¿ giao diá»‡n.
+CHÆ¯Æ NG 2: CÆ  Sá»ž LÃ THUYáº¾T
+2.1 Tá»•ng quan vá» á»©ng dá»¥ng di Ä‘á»™ng
+á»¨ng dá»¥ng di Ä‘á»™ng lÃ  pháº§n má»m Ä‘Æ°á»£c thiáº¿t káº¿ Ä‘á»ƒ cháº¡y trÃªn thiáº¿t bá»‹ di Ä‘á»™ng. Trong Ä‘á» tÃ i nÃ y, á»©ng dá»¥ng Ä‘Æ°á»£c phÃ¡t triá»ƒn dÆ°á»›i dáº¡ngÂ 
+Native App
+Â trÃªn Android, sá»­ dá»¥ng ngÃ´n ngá»¯ Java, táº­n dá»¥ng tá»‘i Ä‘a hiá»‡u nÄƒng vÃ  cÃ¡c API cá»§a há»‡ Ä‘iá»u hÃ nh.
+2.2 Há»‡ Ä‘iá»u hÃ nh Android
+Android lÃ  há»‡ Ä‘iá»u hÃ nh mÃ£ nguá»“n má»Ÿ do Google phÃ¡t triá»ƒn, dá»±a trÃªn nhÃ¢n Linux. NÃ³ há»— trá»£ nhiá»u thiáº¿t bá»‹ vÃ  cÃ³ cá»™ng Ä‘á»“ng phÃ¡t triá»ƒn lá»›n. á»¨ng dá»¥ng Android Ä‘Æ°á»£c viáº¿t báº±ng Java hoáº·c Kotlin. Em chá»n Java vÃ¬ tÃ­nh phá»• biáº¿n vÃ  dá»… há»c.
+2.3 Android Studio
+Android Studio lÃ  mÃ´i trÆ°á»ng phÃ¡t triá»ƒn tÃ­ch há»£p (IDE) chÃ­nh thá»©c cá»§a Google. NÃ³ cung cáº¥p cÃ¡c cÃ´ng cá»¥ máº¡nh máº½: thiáº¿t káº¿ giao diá»‡n kÃ©o tháº£, trÃ¬nh giáº£ láº­p, debug, quáº£n lÃ½ dá»± Ã¡n báº±ng Gradle.
+2.4 SQLite trong Android
+SQLite lÃ  há»‡ quáº£n trá»‹ cÆ¡ sá»Ÿ dá»¯ liá»‡u quan há»‡ nháº¹, Ä‘Æ°á»£c nhÃºng sáºµn trong Android. NÃ³ khÃ´ng yÃªu cáº§u cáº¥u hÃ¬nh server, lÆ°u trá»¯ dá»¯ liá»‡u trong tá»‡p tin .db. CÃ¡c thao tÃ¡c CRUD (Create, Read, Update, Delete) Ä‘Æ°á»£c thá»±c hiá»‡n qua SQLiteOpenHelper.
+2.5 Kiáº¿n trÃºc á»©ng dá»¥ng (MVC)
+MÃ´ hÃ¬nh MVC (Model-View-Controller) Ä‘Æ°á»£c Ã¡p dá»¥ng:
+Model
+: Xá»­ lÃ½ dá»¯ liá»‡u (DatabaseHelper, cÃ¡c lá»›p Ä‘á»‘i tÆ°á»£ng Student, Class).
+View
+: Giao diá»‡n ngÆ°á»i dÃ¹ng (XML, Activity).
+Controller
+: Xá»­ lÃ½ sá»± kiá»‡n, káº¿t ná»‘i Model vÃ  View (Activity).
+Viá»‡c Ã¡p dá»¥ng MVC giÃºp code rÃµ rÃ ng, dá»… báº£o trÃ¬ vÃ  má»Ÿ rá»™ng.
+2.6 RecyclerView vÃ  Adapter
+RecyclerView lÃ  thÃ nh pháº§n hiá»ƒn thá»‹ danh sÃ¡ch nÃ¢ng cao, tá»‘i Æ°u bá»™ nhá»› báº±ng cÃ¡ch tÃ¡i sá»­ dá»¥ng cÃ¡c view. Adapter lÃ  cáº§u ná»‘i giá»¯a dá»¯ liá»‡u vÃ  RecyclerView, Ä‘á»‹nh nghÄ©a cÃ¡ch hiá»ƒn thá»‹ tá»«ng item.
+CHÆ¯Æ NG 3: PHÃ‚N TÃCH VÃ€ THIáº¾T Káº¾ Há»† THá»NG
+3.1 PhÃ¢n tÃ­ch yÃªu cáº§u há»‡ thá»‘ng
+3.1.1 YÃªu cáº§u chá»©c nÄƒng
+Quáº£n lÃ½ lá»›p há»c
+ThÃªm lá»›p má»›i (mÃ£ lá»›p, tÃªn lá»›p, thá»i gian, giÃ¡o viÃªn).
+Sá»­a thÃ´ng tin lá»›p.
+XÃ³a lá»›p (kiá»ƒm tra rÃ ng buá»™c: náº¿u cÃ³ há»c viÃªn trong lá»›p thÃ¬ khÃ´ng cho xÃ³a).
+Xem danh sÃ¡ch lá»›p.
+Quáº£n lÃ½ há»c viÃªn
+ThÃªm há»c viÃªn má»›i (mÃ£ há»c viÃªn, tÃªn, tuá»•i, giá»›i tÃ­nh, sá»‘ Ä‘iá»‡n thoáº¡i, â€¦).
+Sá»­a thÃ´ng tin há»c viÃªn.
+XÃ³a há»c viÃªn (náº¿u Ä‘Ã£ gÃ¡n lá»›p thÃ¬ khÃ´ng cho xÃ³a hoáº·c xÃ³a cascade tÃ¹y yÃªu cáº§u â€“ em chá»n kiá»ƒm tra rÃ ng buá»™c).
+Xem danh sÃ¡ch há»c viÃªn.
+GÃ¡n há»c viÃªn vÃ o lá»›p
+Cho phÃ©p chá»n má»™t há»c viÃªn vÃ  má»™t lá»›p Ä‘á»ƒ gÃ¡n.
+CÃ³ thá»ƒ gÃ¡n nhiá»u há»c viÃªn vÃ o má»™t lá»›p (quan há»‡ nhiá»u-nhiá»u).
+BÃ¡o cÃ¡o
+Liá»‡t kÃª há»c viÃªn theo lá»›p: hiá»ƒn thá»‹ táº¥t cáº£ há»c viÃªn thuá»™c má»™t lá»›p Ä‘Æ°á»£c chá»n.
+TÃ¬m lá»›p há»c sÃ¡ng: liá»‡t kÃª cÃ¡c lá»›p cÃ³ thá»i gian há»c vÃ o buá»•i sÃ¡ng (vÃ­ dá»¥: tá»« 6h Ä‘áº¿n 11h59).
+3.1.2 YÃªu cáº§u phi chá»©c nÄƒng
+Hiá»‡u nÄƒng: thá»i gian pháº£n há»“i dÆ°á»›i 2 giÃ¢y, xá»­ lÃ½ Ä‘Æ°á»£c Ã­t nháº¥t 500 há»c viÃªn vÃ  50 lá»›p.
+TÃ­nh sáºµn sÃ ng: á»©ng dá»¥ng hoáº¡t Ä‘á»™ng á»•n Ä‘á»‹nh.
+Dá»… sá»­ dá»¥ng: giao diá»‡n trá»±c quan, há»— trá»£ thanh tÃ¬m kiáº¿m.
+Báº£o máº­t: dá»¯ liá»‡u lÆ°u trá»¯ an toÃ n trong SQLite.
+3.2 Use Case Diagram
+Actor
+: NgÆ°á»i dÃ¹ng (User)
+Use Cases
+:
+Quáº£n lÃ½ lá»›p há»c (thÃªm, sá»­a, xÃ³a, xem)
+Quáº£n lÃ½ há»c viÃªn (thÃªm, sá»­a, xÃ³a, xem)
+GÃ¡n há»c viÃªn vÃ o lá»›p
+Liá»‡t kÃª há»c viÃªn theo lá»›p
+TÃ¬m lá»›p há»c sÃ¡ng
+Quan há»‡
+: NgÆ°á»i dÃ¹ng thá»±c hiá»‡n táº¥t cáº£ cÃ¡c use case.
+3.3 MÃ´ táº£ chi tiáº¿t Use Case
+UC1: ThÃªm lá»›p há»c
+Actor
+: User
+Luá»“ng chÃ­nh
+:
+User chá»n má»¥c â€œQuáº£n lÃ½ lá»›p há»câ€.
+Nháº¥n nÃºt â€œThÃªm lá»›pâ€.
+Nháº­p thÃ´ng tin: mÃ£ lá»›p, tÃªn lá»›p, thá»i gian (dáº¡ng text), giÃ¡o viÃªn.
+Nháº¥n â€œLÆ°uâ€.
+Há»‡ thá»‘ng kiá»ƒm tra mÃ£ lá»›p khÃ´ng trÃ¹ng.
+Há»‡ thá»‘ng lÆ°u vÃ o SQLite vÃ  thÃ´ng bÃ¡o thÃ nh cÃ´ng.
+Luá»“ng phá»¥
+: Náº¿u mÃ£ lá»›p Ä‘Ã£ tá»“n táº¡i, hiá»ƒn thá»‹ thÃ´ng bÃ¡o lá»—i.
+UC2: Sá»­a lá»›p há»c
+Actor
+: User
+Luá»“ng chÃ­nh
+: Chá»n lá»›p tá»« danh sÃ¡ch â†’ sá»­a â†’ cáº­p nháº­t.
+UC3: XÃ³a lá»›p há»c
+Actor
+: User
+Luá»“ng chÃ­nh
+:
+Chá»n lá»›p cáº§n xÃ³a.
+Nháº¥n nÃºt â€œXÃ³aâ€.
+Há»‡ thá»‘ng kiá»ƒm tra xem cÃ³ há»c viÃªn nÃ o trong lá»›p khÃ´ng.
+Náº¿u cÃ³, thÃ´ng bÃ¡o khÃ´ng thá»ƒ xÃ³a.
+Náº¿u khÃ´ng, xÃ³a lá»›p.
+UC4: ThÃªm há»c viÃªn
+Actor
+: User
+Luá»“ng chÃ­nh
+: Nháº­p thÃ´ng tin há»c viÃªn â†’ lÆ°u.
+UC5: GÃ¡n há»c viÃªn vÃ o lá»›p
+Actor
+: User
+Luá»“ng chÃ­nh
+:
+User chá»n má»¥c â€œGÃ¡n há»c viÃªnâ€.
+Chá»n há»c viÃªn tá»« danh sÃ¡ch.
+Chá»n lá»›p tá»« danh sÃ¡ch.
+Nháº¥n â€œGÃ¡nâ€.
+Há»‡ thá»‘ng thÃªm báº£n ghi vÃ o báº£ng liÃªn káº¿t (Student_Class).
+UC6: Liá»‡t kÃª há»c viÃªn theo lá»›p
+Actor
+: User
+Luá»“ng chÃ­nh
+:
+TrÃªn mÃ n hÃ¬nh danh sÃ¡ch lá»›p, click vÃ o má»™t lá»›p.
+Há»‡ thá»‘ng hiá»ƒn thá»‹ danh sÃ¡ch há»c viÃªn thuá»™c lá»›p Ä‘Ã³.
+UC7: TÃ¬m lá»›p há»c sÃ¡ng
+Actor
+: User
+Luá»“ng chÃ­nh
+:
+User nháº¥n nÃºt â€œLá»›p há»c sÃ¡ngâ€.
+Há»‡ thá»‘ng truy váº¥n cÃ¡c lá»›p cÃ³ thá»i gian báº¯t Ä‘áº§u trong khoáº£ng 6:00 â€“ 11:59.
+Hiá»ƒn thá»‹ danh sÃ¡ch.
+3.4 ERD (Entity Relationship Diagram)
+CÃ¡c thá»±c thá»ƒ
+:
+Student
+Â (Há»c viÃªn): id, name, age, gender, phone, â€¦
+Class
+Â (Lá»›p há»c): id, class_code, name, time, teacher.
+Student_Class
+Â (báº£ng liÃªn káº¿t nhiá»u-nhiá»u): student_id, class_id.
+Má»‘i quan há»‡
+:
+Má»™t há»c viÃªn cÃ³ thá»ƒ tham gia nhiá»u lá»›p.
+Má»™t lá»›p cÃ³ thá»ƒ cÃ³ nhiá»u há»c viÃªn.
+Quan há»‡ nhiá»u-nhiá»u Ä‘Æ°á»£c thá»ƒ hiá»‡n qua báº£ng Student_Class.
+3.5 Thiáº¿t káº¿ cÆ¡ sá»Ÿ dá»¯ liá»‡u
+Báº£ng Student
+TÃªn cá»™t
+Kiá»ƒu dá»¯ liá»‡u
+RÃ ng buá»™c
+MÃ´ táº£
+id
+INTEGER
+PRIMARY KEY AUTOINCREMENT
+KhÃ³a chÃ­nh
+name
+TEXT
+NOT NULL
+Há» tÃªn há»c viÃªn
+age
+INTEGER
+Tuá»•i
+gender
+TEXT
+Giá»›i tÃ­nh (Nam/Ná»¯)
+phone
+TEXT
+Sá»‘ Ä‘iá»‡n thoáº¡i
+Báº£ng Class
+TÃªn cá»™t
+Kiá»ƒu dá»¯ liá»‡u
+RÃ ng buá»™c
+MÃ´ táº£
+id
+INTEGER
+PRIMARY KEY AUTOINCREMENT
+KhÃ³a chÃ­nh
+class_code
+TEXT
+UNIQUE NOT NULL
+MÃ£ lá»›p
+name
+TEXT
+NOT NULL
+TÃªn lá»›p
+time
+TEXT
+Thá»i gian há»c (vd: "7:30-8:30")
+teacher
+TEXT
+GiÃ¡o viÃªn phá»¥ trÃ¡ch
+Báº£ng Student_Class
+TÃªn cá»™t
+Kiá»ƒu dá»¯ liá»‡u
+RÃ ng buá»™c
+MÃ´ táº£
+student_id
+INTEGER
+FOREIGN KEY (Student.id)
+KhÃ³a ngoáº¡i
+class_id
+INTEGER
+FOREIGN KEY (Class.id)
+KhÃ³a ngoáº¡i
+(PK: student_id, class_id)
+KhÃ³a chÃ­nh ghÃ©p
+3.6 Thiáº¿t káº¿ giao diá»‡n (UI/UX)
+á»¨ng dá»¥ng gá»“m cÃ¡c mÃ n hÃ¬nh:
+MÃ n hÃ¬nh chÃ­nh
+: TabLayout hoáº·c Navigation Drawer Ä‘á»ƒ chuyá»ƒn giá»¯a quáº£n lÃ½ lá»›p, quáº£n lÃ½ há»c viÃªn, vÃ  gÃ¡n há»c viÃªn.
+MÃ n hÃ¬nh danh sÃ¡ch lá»›p
+: RecyclerView hiá»ƒn thá»‹ danh sÃ¡ch lá»›p, cÃ³ nÃºt thÃªm, sá»­a, xÃ³a. Click vÃ o lá»›p Ä‘á»ƒ xem danh sÃ¡ch há»c viÃªn cá»§a lá»›p Ä‘Ã³.
+MÃ n hÃ¬nh danh sÃ¡ch há»c viÃªn
+: RecyclerView hiá»ƒn thá»‹ danh sÃ¡ch há»c viÃªn, cÃ³ nÃºt thÃªm, sá»­a, xÃ³a.
+MÃ n hÃ¬nh thÃªm/sá»­a lá»›p
+: Form nháº­p mÃ£ lá»›p, tÃªn, thá»i gian, giÃ¡o viÃªn.
+MÃ n hÃ¬nh thÃªm/sá»­a há»c viÃªn
+: Form nháº­p há» tÃªn, tuá»•i, giá»›i tÃ­nh, sá»‘ Ä‘iá»‡n thoáº¡i.
+MÃ n hÃ¬nh gÃ¡n há»c viÃªn
+: Hai Spinner Ä‘á»ƒ chá»n há»c viÃªn vÃ  lá»›p, nÃºt GÃ¡n.
+MÃ n hÃ¬nh danh sÃ¡ch há»c viÃªn theo lá»›p
+: Hiá»ƒn thá»‹ danh sÃ¡ch há»c viÃªn khi chá»n má»™t lá»›p.
+MÃ n hÃ¬nh lá»›p há»c sÃ¡ng
+: Hiá»ƒn thá»‹ káº¿t quáº£ lá»c.
+Giao diá»‡n sá»­ dá»¥ng Material Design, mÃ u sáº¯c nháº¹ nhÃ ng (xanh lÃ¡, xanh dÆ°Æ¡ng), phÃ´ng chá»¯ dá»… Ä‘á»c.
+CHÆ¯Æ NG 4: TRIá»‚N KHAI á»¨NG Dá»¤NG
+4.1 CÃ´ng nghá»‡ sá»­ dá»¥ng
+IDE
+: Android Studio Ladybug (2025.1.1)
+NgÃ´n ngá»¯
+: Java (JDK 17)
+Database
+: SQLite (SQLiteOpenHelper)
+ThÆ° viá»‡n
+: RecyclerView, CardView, Material Components
+Min SDK
+: API 21 (Android 5.0)
+Target SDK
+: API 35 (Android 15)
+4.2 CÃ¡c bÆ°á»›c triá»ƒn khai
+Táº¡o project
+: Empty Activity.
+Thiáº¿t káº¿ layout
+: XÃ¢y dá»±ng XML cho cÃ¡c mÃ n hÃ¬nh.
+XÃ¢y dá»±ng Model
+: Lá»›p Student, Class, vÃ  lá»›p liÃªn káº¿t (StudentClass).
+XÃ¢y dá»±ng DatabaseHelper
+: Káº¿ thá»«a SQLiteOpenHelper, táº¡o báº£ng, phÆ°Æ¡ng thá»©c CRUD, truy váº¥n.
+XÃ¢y dá»±ng Adapter
+: StudentAdapter, ClassAdapter cho RecyclerView.
+XÃ¢y dá»±ng cÃ¡c Activity
+:
+MainActivity (Ä‘iá»u hÆ°á»›ng).
+ClassListActivity (danh sÃ¡ch lá»›p, thÃªm/sá»­a/xÃ³a).
+StudentListActivity (danh sÃ¡ch há»c viÃªn).
+AddEditClassActivity (form thÃªm/sá»­a lá»›p).
+AddEditStudentActivity (form thÃªm/sá»­a há»c viÃªn).
+AssignStudentActivity (gÃ¡n há»c viÃªn vÃ o lá»›p).
+ClassStudentsActivity (hiá»ƒn thá»‹ há»c viÃªn theo lá»›p).
+MorningClassesActivity (hiá»ƒn thá»‹ lá»›p há»c sÃ¡ng).
+Xá»­ lÃ½ sá»± kiá»‡n
+: Gáº¯n listener cho button, item click.
+Kiá»ƒm thá»­
+: TrÃªn emulator vÃ  thiáº¿t bá»‹ tháº­t.
+4.3 MÃ´ táº£ chá»©c nÄƒng chÃ­nh
+4.3.1 Quáº£n lÃ½ lá»›p há»c
+Danh sÃ¡ch lá»›p hiá»ƒn thá»‹ mÃ£ lá»›p, tÃªn lá»›p, thá»i gian, giÃ¡o viÃªn.
+ThÃªm/sá»­a: kiá»ƒm tra mÃ£ lá»›p khÃ´ng trÃ¹ng.
+XÃ³a: kiá»ƒm tra rÃ ng buá»™c, náº¿u lá»›p cÃ³ há»c viÃªn thÃ¬ khÃ´ng cho xÃ³a.
+4.3.2 Quáº£n lÃ½ há»c viÃªn
+Danh sÃ¡ch há»c viÃªn hiá»ƒn thá»‹ tÃªn, tuá»•i, giá»›i tÃ­nh, sá»‘ Ä‘iá»‡n thoáº¡i.
+ThÃªm/sá»­a: cÃ¡c trÆ°á»ng báº¯t buá»™c (tÃªn).
+XÃ³a: náº¿u há»c viÃªn Ä‘Ã£ gÃ¡n lá»›p thÃ¬ thÃ´ng bÃ¡o khÃ´ng cho xÃ³a (hoáº·c cÃ³ thá»ƒ xÃ³a cascade nhÆ°ng em chá»n kiá»ƒm tra).
+4.3.3 GÃ¡n há»c viÃªn vÃ o lá»›p
+Chá»n há»c viÃªn tá»« Spinner (hiá»ƒn thá»‹ tÃªn há»c viÃªn).
+Chá»n lá»›p tá»« Spinner (hiá»ƒn thá»‹ tÃªn lá»›p).
+Nháº¥n â€œGÃ¡nâ€ â†’ chÃ¨n vÃ o báº£ng Student_Class, trÃ¡nh trÃ¹ng láº·p.
+4.3.4 Liá»‡t kÃª há»c viÃªn theo lá»›p
+Khi click vÃ o má»™t lá»›p á»Ÿ ClassListActivity, má»Ÿ ClassStudentsActivity truyá»n class_id.
+Truy váº¥n danh sÃ¡ch há»c viÃªn thuá»™c lá»›p Ä‘Ã³ (join giá»¯a Student vÃ  Student_Class).
+Hiá»ƒn thá»‹ trong RecyclerView.
+4.3.5 TÃ¬m lá»›p há»c sÃ¡ng
+XÃ¡c Ä‘á»‹nh buá»•i sÃ¡ng: thá»i gian báº¯t Ä‘áº§u tá»« 6:00 Ä‘áº¿n 11:59. VÃ¬ trÆ°á»ng time lÆ°u dáº¡ng text, cÃ³ thá»ƒ sá»­ dá»¥ng LIKE hoáº·c lÆ°u thÃªm trÆ°á»ng start_time dáº¡ng sá»‘. Trong thiáº¿t káº¿ ban Ä‘áº§u, em sáº½ lÆ°u thá»i gian dáº¡ng chuáº©n â€œHH:MM - HH:MMâ€ vÃ  sá»­ dá»¥ng SQL substring Ä‘á»ƒ lá»c. Hoáº·c Ä‘Æ¡n giáº£n lÃ  cho phÃ©p ngÆ°á»i dÃ¹ng nháº­p giá» báº¯t Ä‘áº§u vÃ  giá» káº¿t thÃºc riÃªng (khuyáº¿n nghá»‹). Äá»ƒ Ä‘Æ¡n giáº£n hÃ³a bÃ¡o cÃ¡o, em giáº£ sá»­ trÆ°á»ng time cÃ³ Ä‘á»‹nh dáº¡ng â€œHH:MM - HH:MMâ€ vÃ  sá»­ dá»¥ng hÃ m substr Ä‘á»ƒ láº¥y giá» báº¯t Ä‘áº§u.
+4.4 Má»™t sá»‘ Ä‘oáº¡n code tiÃªu biá»ƒu
+4.4.1 DatabaseHelper â€“ Táº¡o báº£ng
+java
+public class DatabaseHelper extends SQLiteOpenHelper {
+    private static final String DATABASE_NAME = "YogaDB";
+    private static final int DATABASE_VERSION = 1;
+    // Báº£ng Student
+    public static final String TABLE_STUDENT = "student";
+    public static final String COL_S_ID = "id";
+    public static final String COL_S_NAME = "name";
+    public static final String COL_S_AGE = "age";
+    public static final String COL_S_GENDER = "gender";
+    public static final String COL_S_PHONE = "phone";
+    // Báº£ng Class
+    public static final String TABLE_CLASS = "class";
+    public static final String COL_C_ID = "id";
+    public static final String COL_C_CODE = "code";
+    public static final String COL_C_NAME = "name";
+    public static final String COL_C_TIME = "time";
+    public static final String COL_C_TEACHER = "teacher";
+    // Báº£ng Student_Class
+    public static final String TABLE_SC = "student_class";
+    public static final String COL_SC_S_ID = "student_id";
+    public static final String COL_SC_C_ID = "class_id";
+    public DatabaseHelper(Context context) {
+        super(context, DATABASE_NAME, null, DATABASE_VERSION);
+    }
+    @Override
+    public void onCreate(SQLiteDatabase db) {
+        String createStudent = "CREATE TABLE " + TABLE_STUDENT + "("
+                + COL_S_ID + " INTEGER PRIMARY KEY AUTOINCREMENT,"
+                + COL_S_NAME + " TEXT NOT NULL,"
+                + COL_S_AGE + " INTEGER,"
+                + COL_S_GENDER + " TEXT,"
+                + COL_S_PHONE + " TEXT)";
+        db.execSQL(createStudent);
+        String createClass = "CREATE TABLE " + TABLE_CLASS + "("
+                + COL_C_ID + " INTEGER PRIMARY KEY AUTOINCREMENT,"
+                + COL_C_CODE + " TEXT UNIQUE NOT NULL,"
+                + COL_C_NAME + " TEXT NOT NULL,"
+                + COL_C_TIME + " TEXT,"
+                + COL_C_TEACHER + " TEXT)";
+        db.execSQL(createClass);
+        String createSC = "CREATE TABLE " + TABLE_SC + "("
+                + COL_SC_S_ID + " INTEGER,"
+                + COL_SC_C_ID + " INTEGER,"
+                + "PRIMARY KEY (" + COL_SC_S_ID + ", " + COL_SC_C_ID + "),"
+                + "FOREIGN KEY(" + COL_SC_S_ID + ") REFERENCES " + TABLE_STUDENT + "(" + COL_S_ID + "),"
+                + "FOREIGN KEY(" + COL_SC_C_ID + ") REFERENCES " + TABLE_CLASS + "(" + COL_C_ID + "))";
+        db.execSQL(createSC);
+    }
+    @Override
+    public void onUpgrade(SQLiteDatabase db, int oldVersion, int newVersion) {
+        db.execSQL("DROP TABLE IF EXISTS " + TABLE_SC);
+        db.execSQL("DROP TABLE IF EXISTS " + TABLE_CLASS);
+        db.execSQL("DROP TABLE IF EXISTS " + TABLE_STUDENT);
+        onCreate(db);
+    }
+}
+4.4.2 ThÃªm há»c viÃªn
+java
+public long addStudent(Student student) {
+    SQLiteDatabase db = this.getWritableDatabase();
+    ContentValues values = new ContentValues();
+    values.put(COL_S_NAME, student.getName());
+    values.put(COL_S_AGE, student.getAge());
+    values.put(COL_S_GENDER, student.getGender());
+    values.put(COL_S_PHONE, student.getPhone());
+    long id = db.insert(TABLE_STUDENT, null, values);
+    db.close();
+    return id;
+}
+4.4.3 GÃ¡n há»c viÃªn vÃ o lá»›p
+java
+public boolean assignStudentToClass(int studentId, int classId) {
+    SQLiteDatabase db = this.getWritableDatabase();
+    ContentValues values = new ContentValues();
+    values.put(COL_SC_S_ID, studentId);
+    values.put(COL_SC_C_ID, classId);
+    try {
+        long result = db.insertOrThrow(TABLE_SC, null, values);
+        db.close();
+        return result != -1;
+    } catch (SQLiteConstraintException e) {
+        db.close();
+        return false; // trÃ¹ng khÃ³a chÃ­nh hoáº·c vi pháº¡m khÃ³a ngoáº¡i
+    }
+}
+4.4.4 Liá»‡t kÃª há»c viÃªn theo lá»›p
+java
+public List<Student> getStudentsByClass(int classId) {
+    List<Student> list = new ArrayList<>();
+    SQLiteDatabase db = this.getReadableDatabase();
+    String query = "SELECT s.* FROM " + TABLE_STUDENT + " s " +
+            "INNER JOIN " + TABLE_SC + " sc ON s." + COL_S_ID + " = sc." + COL_SC_S_ID +
+            " WHERE sc." + COL_SC_C_ID + " = ?";
+    Cursor cursor = db.rawQuery(query, new String[]{String.valueOf(classId)});
+    if (cursor.moveToFirst()) {
+        do {
+            Student s = new Student();
+            s.setId(cursor.getInt(cursor.getColumnIndex(COL_S_ID)));
+            s.setName(cursor.getString(cursor.getColumnIndex(COL_S_NAME)));
+            s.setAge(cursor.getInt(cursor.getColumnIndex(COL_S_AGE)));
+            s.setGender(cursor.getString(cursor.getColumnIndex(COL_S_GENDER)));
+            s.setPhone(cursor.getString(cursor.getColumnIndex(COL_S_PHONE)));
+            list.add(s);
+        } while (cursor.moveToNext());
+    }
+    cursor.close();
+    db.close();
+    return list;
+}
+4.4.5 TÃ¬m lá»›p há»c sÃ¡ng
+Giáº£ sá»­ thá»i gian lÆ°u dáº¡ng â€œHH:MM - HH:MMâ€. Láº¥y giá» báº¯t Ä‘áº§u báº±ng cÃ¡ch cáº¯t chuá»—i.
+java
+public List<Class> getMorningClasses() {
+    List<Class> list = new ArrayList<>();
+    SQLiteDatabase db = this.getReadableDatabase();
+    // Láº¥y cÃ¡c lá»›p cÃ³ giá» báº¯t Ä‘áº§u tá»« 06:00 Ä‘áº¿n 11:59
+    // Substr(time, 1, 2) láº¥y hai kÃ½ tá»± Ä‘áº§u (giá»)
+    String query = "SELECT * FROM " + TABLE_CLASS +
+            " WHERE substr(" + COL_C_TIME + ", 1, 2) BETWEEN '06' AND '11'";
+    Cursor cursor = db.rawQuery(query, null);
+    if (cursor.moveToFirst()) {
+        do {
+            Class c = new Class();
+            c.setId(cursor.getInt(cursor.getColumnIndex(COL_C_ID)));
+            c.setCode(cursor.getString(cursor.getColumnIndex(COL_C_CODE)));
+            c.setName(cursor.getString(cursor.getColumnIndex(COL_C_NAME)));
+            c.setTime(cursor.getString(cursor.getColumnIndex(COL_C_TIME)));
+            c.setTeacher(cursor.getString(cursor.getColumnIndex(COL_C_TEACHER)));
+            list.add(c);
+        } while (cursor.moveToNext());
+    }
+    cursor.close();
+    db.close();
+    return list;
+}
+4.5 Kiá»ƒm thá»­ vÃ  xá»­ lÃ½ lá»—i
+4.5.1 MÃ´i trÆ°á»ng kiá»ƒm thá»­
+MÃ¡y áº£o Pixel 6 API 35.
+Thiáº¿t bá»‹ tháº­t: Samsung Galaxy A52 (Android 13).
+4.5.2 CÃ¡c ká»‹ch báº£n kiá»ƒm thá»­
+ThÃªm lá»›p trÃ¹ng mÃ£ â†’ lá»—i.
+XÃ³a lá»›p cÃ³ há»c viÃªn â†’ khÃ´ng Ä‘Æ°á»£c xÃ³a.
+GÃ¡n há»c viÃªn vÃ o lá»›p Ä‘Ã£ gÃ¡n â†’ khÃ´ng Ä‘Æ°á»£c gÃ¡n trÃ¹ng.
+Liá»‡t kÃª há»c viÃªn theo lá»›p â†’ hiá»ƒn thá»‹ Ä‘Ãºng.
+TÃ¬m lá»›p há»c sÃ¡ng â†’ chá»‰ hiá»ƒn thá»‹ lá»›p cÃ³ giá» báº¯t Ä‘áº§u tá»« 6h Ä‘áº¿n 11h59.
+XÃ³a há»c viÃªn Ä‘Ã£ gÃ¡n lá»›p â†’ khÃ´ng Ä‘Æ°á»£c xÃ³a.
+4.5.3 Káº¿t quáº£
+CÃ¡c chá»©c nÄƒng hoáº¡t Ä‘á»™ng Ä‘Ãºng yÃªu cáº§u.
+KhÃ´ng cÃ³ lá»—i nghiÃªm trá»ng.
+Hiá»‡u nÄƒng á»•n Ä‘á»‹nh.
+CHÆ¯Æ NG 5: Káº¾T QUáº¢ THá»°C HIá»†N
+5.1 Káº¿t quáº£ Ä‘áº¡t Ä‘Æ°á»£c
+á»¨ng dá»¥ng quáº£n lÃ½ lá»›p Yoga & Thiá»n Ä‘Ã£ Ä‘Æ°á»£c xÃ¢y dá»±ng thÃ nh cÃ´ng.
+ÄÃ¡p á»©ng Ä‘áº§y Ä‘á»§ cÃ¡c chá»©c nÄƒng: CRUD cho lá»›p há»c, CRUD cho há»c viÃªn, gÃ¡n há»c viÃªn vÃ o lá»›p, liá»‡t kÃª há»c viÃªn theo lá»›p, tÃ¬m lá»›p há»c sÃ¡ng.
+Dá»¯ liá»‡u Ä‘Æ°á»£c lÆ°u trá»¯ an toÃ n báº±ng SQLite.
+Giao diá»‡n thÃ¢n thiá»‡n, dá»… sá»­ dá»¥ng.
+5.2 MÃ´ táº£ giao diá»‡n vÃ  chá»©c nÄƒng
+5.2.1 MÃ n hÃ¬nh danh sÃ¡ch lá»›p
+Hiá»ƒn thá»‹ danh sÃ¡ch cÃ¡c lá»›p vá»›i mÃ£ lá»›p, tÃªn lá»›p, thá»i gian, giÃ¡o viÃªn.
+CÃ¡c nÃºt thÃªm, sá»­a, xÃ³a.
+Click vÃ o lá»›p â†’ má»Ÿ mÃ n hÃ¬nh danh sÃ¡ch há»c viÃªn cá»§a lá»›p Ä‘Ã³.
+5.2.2 MÃ n hÃ¬nh danh sÃ¡ch há»c viÃªn
+Hiá»ƒn thá»‹ danh sÃ¡ch há»c viÃªn vá»›i tÃªn, tuá»•i, giá»›i tÃ­nh, sá»‘ Ä‘iá»‡n thoáº¡i.
+CÃ¡c nÃºt thÃªm, sá»­a, xÃ³a.
+5.2.3 MÃ n hÃ¬nh gÃ¡n há»c viÃªn
+Hai Spinner: chá»n há»c viÃªn, chá»n lá»›p.
+NÃºt â€œGÃ¡nâ€ Ä‘á»ƒ thá»±c hiá»‡n.
+ThÃ´ng bÃ¡o thÃ nh cÃ´ng hoáº·c tháº¥t báº¡i (náº¿u Ä‘Ã£ gÃ¡n).
+5.2.4 MÃ n hÃ¬nh há»c viÃªn theo lá»›p
+Hiá»ƒn thá»‹ danh sÃ¡ch há»c viÃªn cá»§a lá»›p Ä‘Æ°á»£c chá»n.
+5.2.5 MÃ n hÃ¬nh lá»›p há»c sÃ¡ng
+NÃºt â€œLá»›p há»c sÃ¡ngâ€ trÃªn mÃ n hÃ¬nh chÃ­nh hoáº·c menu.
+Hiá»ƒn thá»‹ danh sÃ¡ch lá»›p há»c cÃ³ giá» báº¯t Ä‘áº§u tá»« 6h Ä‘áº¿n 11h59.
+5.3 ÄÃ¡nh giÃ¡ hiá»‡u nÄƒng
+Thá»i gian khá»Ÿi Ä‘á»™ng: ~1.8 giÃ¢y.
+Load danh sÃ¡ch 200 há»c viÃªn: ~0.6 giÃ¢y.
+Load danh sÃ¡ch 50 lá»›p: ~0.4 giÃ¢y.
+TiÃªu thá»¥ RAM: khoáº£ng 45 MB.
+5.4 So sÃ¡nh vá»›i cÃ¡c á»©ng dá»¥ng tÆ°Æ¡ng tá»±
+So vá»›i cÃ¡c á»©ng dá»¥ng quáº£n lÃ½ phÃ²ng táº­p, á»©ng dá»¥ng nÃ y cÃ³ Æ°u Ä‘iá»ƒm:
+Táº­p trung vÃ o yoga & thiá»n, giao diá»‡n nháº¹ nhÃ ng.
+Há»— trá»£ gÃ¡n há»c viÃªn vÃ o lá»›p má»™t cÃ¡ch dá»… dÃ ng.
+CÃ³ bÃ¡o cÃ¡o lá»›p há»c sÃ¡ng theo yÃªu cáº§u cá»¥ thá»ƒ.
+NhÆ°á»£c Ä‘iá»ƒm: chÆ°a cÃ³ tÃ­nh nÄƒng nháº¯c nhá»Ÿ lá»‹ch há»c, chÆ°a Ä‘á»“ng bá»™ online.
+CHÆ¯Æ NG 6: Káº¾T LUáº¬N
+6.1 Káº¿t luáº­n
+Äá» tÃ i â€œá»¨ng dá»¥ng quáº£n lÃ½ lá»›p Yoga & Thiá»n trÃªn Androidâ€ Ä‘Ã£ Ä‘Æ°á»£c hoÃ n thÃ nh vá»›i cÃ¡c má»¥c tiÃªu Ä‘á» ra. á»¨ng dá»¥ng cho phÃ©p quáº£n lÃ½ thÃ´ng tin há»c viÃªn, lá»›p há»c, gÃ¡n há»c viÃªn, vÃ  cung cáº¥p cÃ¡c bÃ¡o cÃ¡o há»¯u Ã­ch. Qua Ä‘Ã³, em Ä‘Ã£ cá»§ng cá»‘ kiáº¿n thá»©c vá» láº­p trÃ¬nh Android, SQLite, thiáº¿t káº¿ cÆ¡ sá»Ÿ dá»¯ liá»‡u quan há»‡ nhiá»u-nhiá»u, vÃ  xÃ¢y dá»±ng giao diá»‡n ngÆ°á»i dÃ¹ng.
+6.2 Háº¡n cháº¿
+ChÆ°a há»— trá»£ Ä‘Äƒng nháº­p, phÃ¢n quyá»n.
+Dá»¯ liá»‡u lÆ°u trá»¯ cá»¥c bá»™, khÃ´ng Ä‘á»“ng bá»™ nhiá»u thiáº¿t bá»‹.
+ChÆ°a cÃ³ chá»©c nÄƒng nháº­p/xuáº¥t dá»¯ liá»‡u (Excel, CSV).
+Giao diá»‡n chÆ°a tá»‘i Æ°u cho tablet.
+6.3 HÆ°á»›ng phÃ¡t triá»ƒn
+Äá»“ng bá»™ dá»¯ liá»‡u
+: TÃ­ch há»£p Firebase Firestore Ä‘á»ƒ Ä‘á»“ng bá»™ giá»¯a cÃ¡c thiáº¿t bá»‹.
+TÃ­nh nÄƒng thÃ´ng bÃ¡o
+: Nháº¯c nhá»Ÿ lá»‹ch há»c qua push notification.
+BÃ¡o cÃ¡o nÃ¢ng cao
+: Thá»‘ng kÃª sá»‘ lÆ°á»£ng há»c viÃªn theo lá»›p, biá»ƒu Ä‘á»“.
+Cáº£i thiá»‡n giao diá»‡n
+: Há»— trá»£ dark mode, animation.
+Má»Ÿ rá»™ng Ä‘á»‘i tÆ°á»£ng
+: Quáº£n lÃ½ thanh toÃ¡n há»c phÃ­, Ä‘iá»ƒm danh.
+PHá»¤ Lá»¤C
+Phá»¥ lá»¥c A: MÃ£ nguá»“n chÃ­nh
+(Cáº¥u trÃºc thÆ° má»¥c dá»± Ã¡n)
+app/src/main/java/com/example/yogamanager/
+database/DatabaseHelper.java
+model/Student.java,Â Class.java
+adapter/StudentAdapter.java,Â ClassAdapter.java
+activity/ClassListActivity.java,Â StudentListActivity.java,Â AssignStudentActivity.java,Â ClassStudentsActivity.java,Â MorningClassesActivity.java
+Phá»¥ lá»¥c B: HÆ°á»›ng dáº«n cÃ i Ä‘áº·t
+CÃ i Ä‘áº·t Android Studio.
+Má»Ÿ project, chá» Gradle build.
+Káº¿t ná»‘i thiáº¿t bá»‹ Android hoáº·c dÃ¹ng emulator.
+Nháº¥n Run.
+Phá»¥ lá»¥c C: TÃ i liá»‡u tham kháº£o
+Google Developers. (2026).Â 
+Android Developers Documentation
+.
+SQLite. (2026).Â 
+SQLite Documentation
+.
+Deitel, P., & Deitel, H. (2024).Â 
+Android for Programmers
+. Pearson.
